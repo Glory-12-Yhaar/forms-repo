@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(97, 212, 174);
+}
+form{
+    margin: 100px;
+    margin-top: auto;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border-style: solid;
+    border-radius: 8px;
+}

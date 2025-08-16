@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+    <link rel="stylesheet" href="form_css.css">
+</head>
+<header style="background-color: aquamarine;">
+    <h1>Survey Form</h1>
+    <hr>
+</header>
+
+<body style="text-align: center;">
+
+<br>
+<form>
+    <p>Let us know how we can improve freeCodeCamp</p>  
+    <br>
+    <br>
+    <label for="name">*Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+    <br>
+    <br>
+    <label for="email">*Email:</label>
+    <input type="email" id="email" placeholder="Enter your Email" required>
+    <br>
+    <br>
+    <label for="age">*Age:</label>
+    <input type="number" id="age" placeholder="Age" required>
+    <br>
+    <br>
+    <label for="role">Which option best describes your current role?</label>
+    <select id="role">
+            <option value="Student">Student</option>
+            <option value="Lecturer">Lecturer</option>
+            <option value="staff">Staff</option>
+            <option value="Worker">Worker</option>
+    </select>
+    <br>
+    <br>
+    <label for="recommend">*How likely is that you would recommend freeCodeCampto a friend?:
+    </label>
+        <br>
+        <input type="radio" id="definitely." value="definitely" name="recommend">
+        <label for="definitely">Definitely</label>
+        <br>
+        
+         <input type="radio" id="Maybe" value="Maybe" name="recommend"> 
+        <label for="Maybe">Maybe</label>
+        <br>
+       
+        <input type="radio" id="Not sure" value="Not sure" name="recommend">
+        <label for="Not sure">Not sure</label>
+        
+        <br>
+        <br>
+        <label for="like">What do you like most in FCC:</label>
+            <select id="role">
+            <option value="option">Select an option</option>
+            <option value="option">Option 1</option>
+            <option value="option">Option 2</option>
+            <option value="option">Option 3</option>
+            </select>
+    <br>
+    <br>
+    <label>Things that should be improved in the future (Check all that apply):</label>
+    <br>
+    <input type="checkbox" id="fep" value="Front-end Projects">
+    <label for="fep">Front-end Projects</label><br>
+
+    <input type="checkbox" id="bep" value="Back-end Projects"> 
+    <label for="bep">Back-end Projects</label><br>
+    
+    <input type="checkbox" id="dv" value="Data Visualization">
+    <label for="dv">Data Visualization</label><br>
+     
+    
+
+</form> 
+</body>
+</html>
